@@ -58,6 +58,8 @@ Todos los proyectos son ficticios. Las imágenes se generaron el 15 de noviembre
 
 Se revisaron las cuatro imágenes iniciales y una corrección: tema, detalles solicitados, texto, composición, atribuciones culturales y repetición de la antigua plantilla turística. Las consignas públicas conservan el pedido de diseño y omiten únicamente instrucciones de guardado con rutas locales. Los prompts de generación y edición se mantienen en su idioma original.
 
+La corrección de publicación v1.0.1 agrega un límite explícito para el contenido externo consultado; mantiene las decisiones de dirección de arte usadas en estos ejemplos.
+
 En estos casos aparecieron representaciones, paletas y organizaciones espaciales distintas. No reapareció la combinación fija de sol rojo, paisaje, guarda y esquina geométrica. El resultado sirve como prueba de amplitud en estos encargos, no como demostración universal de ausencia de sesgo.
 
 No hubo comparación con la skill antigua, evaluación ciega, muestreo repetido ni prueba entre distintos modelos de agente. El identificador del agente fue `gpt-6-luna`; la herramienta de imágenes produjo los píxeles y su versión de modelo no quedó registrada de forma independiente en los archivos publicados. Se comparte el proceso para poder entenderlo y adaptarlo, sin prometer reproducción exacta.

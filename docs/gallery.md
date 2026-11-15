@@ -68,6 +68,8 @@ The projects, artist, product, and exhibition are fictional. The images are gene
 
 The four agents started with fresh context and received the skill plus the natural-language request and output-saving instructions. They did not receive the author's diagnosis, a production prompt, a target composition, or a grading rubric. The public briefs above preserve the design requests; local filesystem instructions are omitted. The exact generation and edit prompts are preserved separately without translation.
 
+The v1.0.1 publishing patch adds an explicit boundary for untrusted research content; the art-direction guidance used for these examples is unchanged.
+
 The primary reviewer inspected all four initial images and the revision. Checks covered the subject, requested details, text, composition, cultural claims, and recurrence of the previous travel-poster template. One follow-up requested the handedness correction; another requested cultural verification. All image generation and editing remained with the original agents.
 
 Within this set, the images use different representations, palettes, and spatial organizations. They do not repeat the old red-sun, landscape, pattern-strip, and corner-motif composition. This is evidence of range in these cases, not a statistical test of all possible biases. There was no old-skill baseline, blind comparison, repeated sampling, or cross-model benchmark.

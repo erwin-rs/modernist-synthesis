@@ -4,7 +4,7 @@ Modernist Synthesis es una skill de dirección de arte para diseño editorial co
 
 [English](README.md) · [Galería y proceso](docs/gallery.es.md) · [Guía de instalación](docs/installation.md) · [Instrucciones de la skill](skills/modernist-synthesis/SKILL.md)
 
-Mantenida por [fedeclavero](https://github.com/fedeclavero). Versión 1.0.0 · Licencia MIT.
+Mantenida por [fedeclavero](https://github.com/fedeclavero). Versión 1.0.1 · Licencia MIT.
 
 ## Instalación rápida
 

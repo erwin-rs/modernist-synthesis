@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use or discuss this skill, please cite this repository and its version."
 type: software
 title: "Modernist Synthesis: Editorial Design Skill for AI Agents"
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-11-15
 authors:
   - name: "fedeclavero"

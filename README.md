@@ -4,7 +4,7 @@ Modernist Synthesis is an open-source art-direction skill for contemporary edito
 
 [Español](README.es.md) · [Visual examples and process](docs/gallery.md) · [Installation guide](docs/installation.md) · [Skill instructions](skills/modernist-synthesis/SKILL.md)
 
-Maintained by [fedeclavero](https://github.com/fedeclavero). Version 1.0.0 · MIT license.
+Maintained by [fedeclavero](https://github.com/fedeclavero). Version 1.0.1 · MIT license.
 
 ## Install in one command
 

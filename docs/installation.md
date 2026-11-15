@@ -40,7 +40,7 @@ The CLI's supported targets and paths can evolve. See its [agent reference](http
 ## Pin a release
 
 ```bash
-npx skills add fedeclavero/modernist-synthesis@v1.0.0 --skill modernist-synthesis -a codex -y
+npx skills add fedeclavero/modernist-synthesis@v1.0.1 --skill modernist-synthesis -a codex -y
 ```
 
 Use a release tag when you want an identified version rather than the current default branch.
@@ -57,7 +57,7 @@ Add `-g` to list or remove global installations. Follow the CLI's scope selectio
 
 ## Manual installation without Node.js
 
-1. Download [the standalone skill archive](https://github.com/fedeclavero/modernist-synthesis/releases/download/v1.0.0/modernist-synthesis-v1.0.0.zip), or clone this repository.
+1. Download [the standalone skill archive](https://github.com/fedeclavero/modernist-synthesis/releases/download/v1.0.1/modernist-synthesis-v1.0.1.zip), or clone this repository.
 2. Copy the entire `modernist-synthesis` folder from the archive, or `skills/modernist-synthesis` from the repository, into the skill directory supported by your agent.
 3. Keep `SKILL.md`, `references/`, `scripts/`, `assets/`, and `LICENSE` together. Copying only `SKILL.md` loses the references.
 4. Refresh the agent's skill list or start a new session if it still has the old instructions in context.
