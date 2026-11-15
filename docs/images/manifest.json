@@ -1,0 +1,87 @@
+[
+  {
+    "id": "bandoneon-final",
+    "preview": "docs/images/bandoneon-final.webp",
+    "original_release_asset": "bandoneon-final.png",
+    "original_dimensions": {
+      "width": 1672,
+      "height": 941
+    },
+    "preview_dimensions": {
+      "width": 1200,
+      "height": 675
+    },
+    "preview_bytes": 128338,
+    "content": "AI-generated example; preview only resized and encoded as WebP",
+    "original_sha256": "27e005fdce1452f15e2f8774d7cc30ba9d85def6d667577e355e916cec3fd1f4",
+    "preview_sha256": "d7d3c12850747ca6a5e750308c97e746ac32478338823f8e30c996785c32d7fa"
+  },
+  {
+    "id": "bandoneon-initial",
+    "preview": "docs/images/bandoneon-initial.webp",
+    "original_release_asset": "bandoneon-initial.png",
+    "original_dimensions": {
+      "width": 1672,
+      "height": 941
+    },
+    "preview_dimensions": {
+      "width": 1200,
+      "height": 675
+    },
+    "preview_bytes": 131942,
+    "content": "AI-generated example; preview only resized and encoded as WebP",
+    "original_sha256": "362c3e1c65b48e785e7da9172210f77034718dd516ab657722afbc7c7b19a320",
+    "preview_sha256": "a4bc1f18add3452b3be6f01e28583ef88c1924c41914873f1761887cd157b6ca"
+  },
+  {
+    "id": "korean-ceramics-catalogue",
+    "preview": "docs/images/korean-ceramics-catalogue.webp",
+    "original_release_asset": "korean-ceramics-catalogue.png",
+    "original_dimensions": {
+      "width": 1024,
+      "height": 1536
+    },
+    "preview_dimensions": {
+      "width": 800,
+      "height": 1200
+    },
+    "preview_bytes": 68624,
+    "content": "AI-generated example; preview only resized and encoded as WebP",
+    "original_sha256": "46ab8628efd6513dcb6617bdf814fccbd75daaa305ac5105abb339838c3b2a0a",
+    "preview_sha256": "5afa4d85509a3bfb04e6af14de660a276688692339c065e5640f01e89c515721"
+  },
+  {
+    "id": "memory-album-cover",
+    "preview": "docs/images/memory-album-cover.webp",
+    "original_release_asset": "memory-album-cover.png",
+    "original_dimensions": {
+      "width": 1254,
+      "height": 1254
+    },
+    "preview_dimensions": {
+      "width": 1200,
+      "height": 1200
+    },
+    "preview_bytes": 35912,
+    "content": "AI-generated example; preview only resized and encoded as WebP",
+    "original_sha256": "1613bfcecc05dc9c6117c56b71c6df1cef250ca3c5fbe6b554f44345f009cc00",
+    "preview_sha256": "68b84443bc212c11e780ae573ee12843c0b4d7d118d105f64bdb8a33d5b393e4"
+  },
+  {
+    "id": "vector-09-running-shoe",
+    "preview": "docs/images/vector-09-running-shoe.webp",
+    "original_release_asset": "vector-09-running-shoe.png",
+    "original_dimensions": {
+      "width": 1024,
+      "height": 1536
+    },
+    "preview_dimensions": {
+      "width": 800,
+      "height": 1200
+    },
+    "preview_bytes": 78154,
+    "content": "AI-generated example; preview only resized and encoded as WebP",
+    "original_sha256": "1a4051c4a0164bc1a672cb337271d8d598dc0c7a67cf7bf3b9f9a44b8e4161cc",
+    "preview_sha256": "303dfd359a9beaac5beaab58ae55ea52d4b5733f76e05484f9ebbc69464bb66b"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Visual design",
+      "description": "Contemporary editorial art direction, image prompts, and a design system that adapts across subjects and media.",
+      "skills": [
+        "modernist-synthesis"
+      ]
+    }
+  ]
+}

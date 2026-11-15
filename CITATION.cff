@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use or discuss this skill, please cite this repository and its version."
+type: software
+title: "Modernist Synthesis: Editorial Design Skill for AI Agents"
+version: 1.0.0
+date-released: 2026-11-15
+authors:
+  - name: "fedeclavero"
+repository-code: "https://github.com/fedeclavero/modernist-synthesis"
+url: "https://github.com/fedeclavero/modernist-synthesis"
+license: MIT
+abstract: "An art-direction skill combining modern Japanese graphic design, Swiss typography, minimalist architectural thinking, Bauhaus form and colour, and culturally grounded illustration across subjects and media."
+keywords:
+  - agent skills
+  - editorial design
+  - art direction
+  - image generation
+  - modernist design

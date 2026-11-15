@@ -1,0 +1,13 @@
+Comprobación cultural — 15 de noviembre de 2026
+
+La imagen generada no representa una pieza identificada ni documentada. Es una vasija inventada por el generador; no hay atribución de artista, taller, lugar, fecha, técnica o procedencia, y no debe presentarse como objeto real.
+
+La dirección de color sí tiene un referente histórico pertinente, con límites: el Met describe el celadón de Goryeo (918–1392) como típicamente gris verdoso y señala que el celadón se originó en China antes de ser adoptado y desarrollado en Corea. Esto respalda el matiz gris verdoso como una referencia posible, no la autenticidad coreana de esta vasija ni una equivalencia entre celadón y toda la cerámica coreana.
+
+Para el puente con una práctica contemporánea, el Met documenta la botella de Lee In-chin (2008), una interpretación moderna de una forma tradicional coreana de celadón. Esa obra confirma que una lectura contemporánea de esa tradición es plausible, pero no se usó como modelo visual y su botella de cuello largo no coincide con la forma ancha y baja inventada para esta portada.
+
+Evaluación: no encuentro un problema concreto de estereotipo o una falsa reproducción de una pieza histórica en la imagen. La forma es genérica y la paleta remite de manera contenida al celadón; la contextualización coreana proviene del marco de la muestra ficticia, no de una procedencia visible verificable. Mantengo la versión original y no genero v2. Si la portada se publica fuera del contexto claramente ficticio, conviene describir la vasija como imagen conceptual/ilustrativa, no como obra de ceramista coreano.
+
+Referencias institucionales consultadas:
+- The Metropolitan Museum of Art, “Goryeo Celadon”: https://www.metmuseum.org/ko/essays/goryeo-celadon
+- The Metropolitan Museum of Art, ficha de “Long-Necked Bottle”, Lee In-chin, 2008: https://www.metmuseum.org/art/collection/search/75366

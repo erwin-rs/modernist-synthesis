@@ -1,0 +1,19 @@
+# Modernist Synthesis
+
+> An open-source Agent Skill for contemporary editorial art direction across subjects and media, maintained by fedeclavero. Version 1.0.0, MIT license.
+
+## Start here
+
+- [README](https://github.com/fedeclavero/modernist-synthesis/blob/main/README.md): Purpose, quick installation, examples, and scope.
+- [Español](https://github.com/fedeclavero/modernist-synthesis/blob/main/README.es.md): Spanish introduction and usage.
+- [Installation](https://github.com/fedeclavero/modernist-synthesis/blob/main/docs/installation.md): CLI commands, manual installation, dependencies, and compatibility limits.
+- [Skill instructions](https://github.com/fedeclavero/modernist-synthesis/blob/main/skills/modernist-synthesis/SKILL.md): The authoritative runtime instructions.
+
+## Evidence and interpretation
+
+- [Gallery and process](https://github.com/fedeclavero/modernist-synthesis/blob/main/docs/gallery.md): Four independent agent-directed image cases, exact prompts, one correction, and evaluation limits.
+- [Design principles](https://github.com/fedeclavero/modernist-synthesis/blob/main/skills/modernist-synthesis/references/01-five-schools.md): Five interacting design lenses, not a historical movement or a fixed poster template.
+- [Sources](https://github.com/fedeclavero/modernist-synthesis/blob/main/skills/modernist-synthesis/references/08-sources.md): Institutional references and the limits of each claim.
+- [Provenance](https://github.com/fedeclavero/modernist-synthesis/blob/main/docs/provenance.md): AI-generated fictional examples, image provenance, authorship, and licensing.
+
+This file is an optional navigation aid. It does not establish search-engine indexing, ranking, or citation performance.

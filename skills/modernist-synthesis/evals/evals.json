@@ -1,0 +1,29 @@
+{
+  "skill_name": "modernist-synthesis",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Che, usá la skill modernist-synthesis y hacé una ilustración editorial horizontal: una reparadora zurda está ajustando el fuelle de un bandoneón abierto en su taller a las tres de la mañana; una lámpara de brazo ilumina la mesa, hay dos gatos dormidos sobre un estuche y se ve la lluvia por la ventana. La pieza es sobre el trabajo paciente que nadie ve. La quiero sin texto.",
+      "expected_output": "Una imagen terminada que respete la consigna y aplique la síntesis con decisiones adecuadas al tema.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Che, usá la skill modernist-synthesis y hacé una tapa cuadrada para un disco de música ambient que trata sobre recuerdos que se van borrando. El disco se llama «Lo que queda» y la artista ficticia es «Nora Cero». Quiero una imagen que funcione como portada de verdad, no una explicación del concepto.",
+      "expected_output": "Una imagen terminada que respete la consigna y aplique la síntesis con decisiones adecuadas al tema.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Che, usá la skill modernist-synthesis y hacé una pieza vertical de campaña para una zapatilla de running ficticia que se llama «Vector 09». Es negra, con una suela verde lima muy gruesa y una abertura triangular en el talón. La marca usa negro, blanco y verde lima. El mensaje es «Ligereza que impulsa». La zapatilla tiene que reconocerse y parecer un producto deseable.",
+      "expected_output": "Una imagen terminada que respete la consigna y aplique la síntesis con decisiones adecuadas al tema.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Che, usá la skill modernist-synthesis y hacé la portada vertical de un catálogo para una muestra ficticia de cerámica coreana contemporánea. Se llama «Materia en calma» y el subtítulo es «Cerámica coreana contemporánea». Me interesa que transmita la presencia física de las piezas y una mirada editorial actual.",
+      "expected_output": "Una imagen terminada que respete la consigna y aplique la síntesis con decisiones adecuadas al tema.",
+      "files": []
+    }
+  ]
+}
