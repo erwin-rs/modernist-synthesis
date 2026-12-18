@@ -6,8 +6,8 @@ version: 1.0.1
 date-released: 2026-11-15
 authors:
   - name: "fedeclavero"
-repository-code: "https://github.com/fedeclavero/modernist-synthesis"
-url: "https://github.com/fedeclavero/modernist-synthesis"
+repository-code: "https://github.com/erwin-rs/modernist-synthesis"
+url: "https://github.com/erwin-rs/modernist-synthesis"
 license: MIT
 abstract: "An art-direction skill combining modern Japanese graphic design, Swiss typography, minimalist architectural thinking, Bauhaus form and colour, and culturally grounded illustration across subjects and media."
 keywords:

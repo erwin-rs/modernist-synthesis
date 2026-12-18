@@ -9,26 +9,26 @@ Modernist Synthesis is distributed as an Agent Skill. The recommended installer 
 Run from the project where you want to use it:
 
 ```bash
-npx skills add fedeclavero/modernist-synthesis
+npx skills add erwin-rs/modernist-synthesis
 ```
 
 Select the skill and agent when prompted. Omit `-g` for project scope; include it for user-wide scope. To inspect the repository without installing:
 
 ```bash
-npx skills add fedeclavero/modernist-synthesis --list
+npx skills add erwin-rs/modernist-synthesis --list
 ```
 
 ## Choose agents explicitly
 
 ```bash
 # Codex, project-local
-npx skills add fedeclavero/modernist-synthesis --skill modernist-synthesis -a codex -y
+npx skills add erwin-rs/modernist-synthesis --skill modernist-synthesis -a codex -y
 
 # Claude Code and OpenCode, global
-npx skills add fedeclavero/modernist-synthesis --skill modernist-synthesis -g -a claude-code -a opencode -y
+npx skills add erwin-rs/modernist-synthesis --skill modernist-synthesis -g -a claude-code -a opencode -y
 
 # Antigravity and Antigravity CLI, global
-npx skills add fedeclavero/modernist-synthesis --skill modernist-synthesis -g -a antigravity -a antigravity-cli -y
+npx skills add erwin-rs/modernist-synthesis --skill modernist-synthesis -g -a antigravity -a antigravity-cli -y
 ```
 
 These are installer targets, not claims that each application was independently tested for image generation. The skill's core instructions are portable; producing an image depends on the host agent's tools.
@@ -40,7 +40,7 @@ The CLI's supported targets and paths can evolve. See its [agent reference](http
 ## Pin a release
 
 ```bash
-npx skills add fedeclavero/modernist-synthesis@v1.0.1 --skill modernist-synthesis -a codex -y
+npx skills add erwin-rs/modernist-synthesis@v1.0.1 --skill modernist-synthesis -a codex -y
 ```
 
 Use a release tag when you want an identified version rather than the current default branch.
@@ -57,7 +57,7 @@ Add `-g` to list or remove global installations. Follow the CLI's scope selectio
 
 ## Manual installation without Node.js
 
-1. Download [the standalone skill archive](https://github.com/fedeclavero/modernist-synthesis/releases/download/v1.0.1/modernist-synthesis-v1.0.1.zip), or clone this repository.
+1. Download [the standalone skill archive](https://github.com/erwin-rs/modernist-synthesis/releases/download/v1.0.1/modernist-synthesis-v1.0.1.zip), or clone this repository.
 2. Copy the entire `modernist-synthesis` folder from the archive, or `skills/modernist-synthesis` from the repository, into the skill directory supported by your agent.
 3. Keep `SKILL.md`, `references/`, `scripts/`, `assets/`, and `LICENSE` together. Copying only `SKILL.md` loses the references.
 4. Refresh the agent's skill list or start a new session if it still has the old instructions in context.

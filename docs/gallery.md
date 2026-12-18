@@ -20,7 +20,7 @@ The projects, artist, product, and exhibition are fictional. The images are gene
 
 ![Initial version of the bandoneon scene, before the handedness correction](images/bandoneon-initial.webp)
 
-[Exact generation prompt](examples/bandoneon/prompt.txt) · [Exact edit prompt](examples/bandoneon/prompt-v2.txt) · [Revision note](examples/bandoneon/nota-v2.txt) · [Original first PNG](https://github.com/fedeclavero/modernist-synthesis/releases/download/v1.0.0/bandoneon-initial.png) · [Original revised PNG](https://github.com/fedeclavero/modernist-synthesis/releases/download/v1.0.0/bandoneon-final.png)
+[Exact generation prompt](examples/bandoneon/prompt.txt) · [Exact edit prompt](examples/bandoneon/prompt-v2.txt) · [Revision note](examples/bandoneon/nota-v2.txt) · [Original first PNG](https://github.com/erwin-rs/modernist-synthesis/releases/download/v1.0.0/bandoneon-initial.png) · [Original revised PNG](https://github.com/erwin-rs/modernist-synthesis/releases/download/v1.0.0/bandoneon-final.png)
 
 ## 2. Lo que queda — ambient album cover
 
@@ -34,7 +34,7 @@ The projects, artist, product, and exhibition are fictional. The images are gene
 
 **Observed result.** Square format, legible requested text, and a quiet abstract image. The title reads “Lo que queda” and the artist “Nora Cero”. Its material and palette differ from the narrative illustration and product campaign.
 
-[Exact generation prompt](examples/memory/prompt.txt) · [Agent note](examples/memory/nota.txt) · [Original PNG](https://github.com/fedeclavero/modernist-synthesis/releases/download/v1.0.0/memory-album-cover.png)
+[Exact generation prompt](examples/memory/prompt.txt) · [Agent note](examples/memory/nota.txt) · [Original PNG](https://github.com/erwin-rs/modernist-synthesis/releases/download/v1.0.0/memory-album-cover.png)
 
 ## 3. Vector 09 — product campaign
 
@@ -48,7 +48,7 @@ The projects, artist, product, and exhibition are fictional. The images are gene
 
 **Observed result.** The black shoe, thick lime sole, and triangular heel opening are visible. The required Spanish message is legible; the name is displayed as “VECTOR 09”. This is a fictional product design, not a test of fidelity to a supplied commercial product photograph.
 
-[Exact generation prompt](examples/running-shoe/prompt.txt) · [Agent note](examples/running-shoe/nota.txt) · [Original PNG](https://github.com/fedeclavero/modernist-synthesis/releases/download/v1.0.0/vector-09-running-shoe.png)
+[Exact generation prompt](examples/running-shoe/prompt.txt) · [Agent note](examples/running-shoe/nota.txt) · [Original PNG](https://github.com/erwin-rs/modernist-synthesis/releases/download/v1.0.0/vector-09-running-shoe.png)
 
 ## 4. Materia en calma — ceramics catalogue
 
@@ -62,7 +62,7 @@ The projects, artist, product, and exhibition are fictional. The images are gene
 
 **Cultural-context limit.** The vessel was invented by the generator. The agent did not use a documented artwork before generating it. A follow-up checked the grey-green colour direction against Goryeo celadon and a contemporary example by Lee In-chin. Those references provide context; they do not authenticate this vessel, identify its maker, or represent all Korean ceramics. No image revision was made after that check.
 
-[Exact generation prompt](examples/ceramics/prompt.txt) · [Agent note](examples/ceramics/nota.txt) · [Cultural verification and sources](examples/ceramics/comprobacion-cultural.txt) · [Original PNG](https://github.com/fedeclavero/modernist-synthesis/releases/download/v1.0.0/korean-ceramics-catalogue.png)
+[Exact generation prompt](examples/ceramics/prompt.txt) · [Agent note](examples/ceramics/nota.txt) · [Cultural verification and sources](examples/ceramics/comprobacion-cultural.txt) · [Original PNG](https://github.com/erwin-rs/modernist-synthesis/releases/download/v1.0.0/korean-ceramics-catalogue.png)
 
 ## Evaluation method and limits
 

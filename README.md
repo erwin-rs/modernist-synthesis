@@ -4,20 +4,20 @@ Modernist Synthesis is an open-source art-direction skill for contemporary edito
 
 [Español](README.es.md) · [Visual examples and process](docs/gallery.md) · [Installation guide](docs/installation.md) · [Skill instructions](skills/modernist-synthesis/SKILL.md)
 
-Maintained by [fedeclavero](https://github.com/fedeclavero). Version 1.0.1 · MIT license.
+Maintained by [erwin-rs](https://github.com/erwin-rs). Version 1.0.1 · MIT license.
 
 ## Install in one command
 
 Requires **Node.js 22.20 or later** for the installer.
 
 ```bash
-npx skills add fedeclavero/modernist-synthesis
+npx skills add erwin-rs/modernist-synthesis
 ```
 
 Choose `modernist-synthesis` and your agent in the installer. Installation is project-local by default. To install globally for selected agents without prompts:
 
 ```bash
-npx skills add fedeclavero/modernist-synthesis --skill modernist-synthesis -g -a codex -a claude-code -a opencode -a antigravity -y
+npx skills add erwin-rs/modernist-synthesis --skill modernist-synthesis -g -a codex -a claude-code -a opencode -a antigravity -y
 ```
 
 The skill itself is Markdown instructions. An image-generation or design tool is needed to make images; Python 3 is only needed for the optional grid helper. See [installation, updates, manual setup, and compatibility](docs/installation.md).

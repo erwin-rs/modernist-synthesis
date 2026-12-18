@@ -16,7 +16,7 @@ Todos los proyectos son ficticios. Las imágenes se generaron el 15 de noviembre
 
 **Revisión:** la primera versión dejaba ambigua la mano dominante. El mismo agente editó la imagen para que la izquierda anatómica usara la herramienta. Se conservaron el original y ambos prompts. La escena sugiere madrugada; no incluye un reloj que indique exactamente las 3:00.
 
-[Primer resultado](images/bandoneon-initial.webp) · [Prompt original](examples/bandoneon/prompt.txt) · [Prompt de edición](examples/bandoneon/prompt-v2.txt) · [PNG inicial](https://github.com/fedeclavero/modernist-synthesis/releases/download/v1.0.0/bandoneon-initial.png) · [PNG corregido](https://github.com/fedeclavero/modernist-synthesis/releases/download/v1.0.0/bandoneon-final.png)
+[Primer resultado](images/bandoneon-initial.webp) · [Prompt original](examples/bandoneon/prompt.txt) · [Prompt de edición](examples/bandoneon/prompt-v2.txt) · [PNG inicial](https://github.com/erwin-rs/modernist-synthesis/releases/download/v1.0.0/bandoneon-initial.png) · [PNG corregido](https://github.com/erwin-rs/modernist-synthesis/releases/download/v1.0.0/bandoneon-final.png)
 
 ## Lo que queda: portada de disco
 
@@ -28,7 +28,7 @@ Todos los proyectos son ficticios. Las imágenes se generaron el 15 de noviembre
 
 **Resultado observado:** formato cuadrado y los dos textos correctos. La abstracción responde al tema en lugar de funcionar como nivel obligatorio de calidad.
 
-[Prompt exacto](examples/memory/prompt.txt) · [Nota del agente](examples/memory/nota.txt) · [PNG original](https://github.com/fedeclavero/modernist-synthesis/releases/download/v1.0.0/memory-album-cover.png)
+[Prompt exacto](examples/memory/prompt.txt) · [Nota del agente](examples/memory/nota.txt) · [PNG original](https://github.com/erwin-rs/modernist-synthesis/releases/download/v1.0.0/memory-album-cover.png)
 
 ## Vector 09: campaña de producto
 
@@ -40,7 +40,7 @@ Todos los proyectos son ficticios. Las imágenes se generaron el 15 de noviembre
 
 **Resultado observado:** se distinguen los rasgos pedidos y se lee el mensaje. Es un producto inventado: no demuestra fidelidad a una zapatilla comercial de referencia.
 
-[Prompt exacto](examples/running-shoe/prompt.txt) · [Nota del agente](examples/running-shoe/nota.txt) · [PNG original](https://github.com/fedeclavero/modernist-synthesis/releases/download/v1.0.0/vector-09-running-shoe.png)
+[Prompt exacto](examples/running-shoe/prompt.txt) · [Nota del agente](examples/running-shoe/nota.txt) · [PNG original](https://github.com/erwin-rs/modernist-synthesis/releases/download/v1.0.0/vector-09-running-shoe.png)
 
 ## Materia en calma: catálogo de cerámica
 
@@ -52,7 +52,7 @@ Todos los proyectos son ficticios. Las imágenes se generaron el 15 de noviembre
 
 **Límite cultural:** el generador inventó la vasija y no se usó una obra documentada antes de producirla. La comprobación posterior encontró referencias pertinentes para el gris verdoso del celadón, pero eso no autentica el objeto ni representa toda la cerámica coreana. No se hizo una segunda imagen.
 
-[Prompt exacto](examples/ceramics/prompt.txt) · [Comprobación cultural y fuentes](examples/ceramics/comprobacion-cultural.txt) · [PNG original](https://github.com/fedeclavero/modernist-synthesis/releases/download/v1.0.0/korean-ceramics-catalogue.png)
+[Prompt exacto](examples/ceramics/prompt.txt) · [Comprobación cultural y fuentes](examples/ceramics/comprobacion-cultural.txt) · [PNG original](https://github.com/erwin-rs/modernist-synthesis/releases/download/v1.0.0/korean-ceramics-catalogue.png)
 
 ## Qué se comprobó
 
